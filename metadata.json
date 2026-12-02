@@ -1,0 +1,6 @@
+{
+  "name": "Bancassurance V3",
+  "description": "Application métier de bancassurance (v3.9.4) — souscription, gestion financière, pièces justificatives, consultation et administration RBAC par agence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

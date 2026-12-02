@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.bancassurance.v3.OracleH2IntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.26 s -- in com.bancassurance.v3.OracleH2IntegrationTest
